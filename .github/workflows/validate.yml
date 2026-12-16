@@ -24,3 +24,5 @@ jobs:
           python-version: "3.11"
       - name: Validate CSV schemas and approved counties
         run: python scripts/validate_pipeline.py
+      - name: Run underwriting tests
+        run: python -m unittest discover -s tests -v
