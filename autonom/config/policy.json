@@ -1,0 +1,16 @@
+{
+  "project": "AUTONOM",
+  "starting_capital_usd": 0,
+  "evaluation_window_days": 30,
+  "survival_metric": "positive_cleared_operating_cash_after_expenses",
+  "pre_revenue_spend_limit_usd": 0,
+  "reinvestment_fraction_of_net_profit": 0.8,
+  "reserve_fraction_of_net_profit": 0.2,
+  "debt_allowed": false,
+  "external_outreach_requires_approval": true,
+  "public_deployment_requires_approval": true,
+  "payments_and_transfers_require_approval": true,
+  "contract_signing_requires_approval": true,
+  "shutdown_on_failed_survival_test": true,
+  "preserve_audit_records_on_shutdown": true
+}
