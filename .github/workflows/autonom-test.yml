@@ -1,0 +1,30 @@
+name: AUTONOM scaffold tests
+
+on:
+  push:
+    branches: [feature/autonom-bootstrap]
+    paths:
+      - "autonom/**"
+      - ".github/workflows/autonom-test.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "autonom/**"
+      - ".github/workflows/autonom-test.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run AUTONOM tests
+        run: python -m unittest discover -s autonom/tests -v
